@@ -65,10 +65,10 @@
             color: #D6B56D;
         }
 
-        .hero p, .about p {
-            color: #cbd5e1;
-            max-width: 650px;
-        }
+        .hero p, .about-content p {
+         color: #cbd5e1;
+         max-width: 650px;
+         }
 
         .btn {
             display: inline-block;
@@ -152,9 +152,10 @@
     margin-bottom: 22px;
 }
 
+
 .about-details {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
     margin-top: 35px;
 }
@@ -180,6 +181,7 @@
     color: #cbd5e1;
     line-height: 1.7;
     margin-bottom: 8px;
+    max-width: none;
 }
 
 @media (max-width: 600px) {
@@ -187,8 +189,7 @@
         grid-template-columns: 1fr;
     }
 }
-
-        
+       
     </style>
 </head>
 
