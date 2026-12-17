@@ -277,6 +277,25 @@ body.light-mode p {
 body.light-mode h2 {
     color: #101D32;
 }
+        #topButton {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #D6B56D;
+    color: #101D32;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+#topButton:hover {
+    transform: translateY(-5px);
+}
     </style>
 </head>
 
@@ -427,5 +446,8 @@ themeButton.addEventListener("click", function() {
     }
 });
 </script>
+    <button id="topButton" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+    ↑
+</button>
 </body>
 </html>
