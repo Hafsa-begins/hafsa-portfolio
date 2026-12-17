@@ -50,12 +50,24 @@
         }
 
         .hero {
-            min-height: 420px;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-        }
+         min-height: 420px;
+         display: flex;
+         flex-direction: row;
+         justify-content: space-between;
+         align-items: center;
+         gap: 40px;
+       }
 
+      .hero-content {
+       flex: 1;
+       }
+
+     .hero-image {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     }
+        
         .hero h1 {
             font-size: 46px;
             margin: 10px 0;
@@ -148,6 +160,16 @@
     .hero h1 {
         font-size: 34px;
     }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero .btn {
+        margin-left: auto;
+        margin-right: auto;
+    }
 }
 
 /* About Section Styling */
@@ -218,18 +240,18 @@
 </header>
 
 <section class="hero" id="home">
-    <p class="gold">HELLO, WELCOME TO MY PORTFOLIO</p>
-    <img src="profile.jpg.jpeg" alt="Hafsa Asghar" class="profile-pic">
-    <h1>I'm <span class="gold">Hafsa Asghar</span></h1>
-    <h3>Software Engineering Student</h3>
-    <p>
-        I am passionate about programming, web development
-        and learning new technologies. I enjoy creating
-        practical solutions through technology.
-    </p>
-    <a href="#projects" class="btn">Explore My Projects</a>
-</section>
+    <div class="hero-content">
+        <p class="gold">HELLO, WELCOME TO MY PORTFOLIO</p>
+        <h1>I'm <span class="gold">Hafsa Asghar</span></h1>
+        <h3>Software Engineering Student</h3>
+        <p>I am passionate about programming, web development and learning new technologies. I enjoy creating practical solutions through technology.</p>
+        <a href="#projects" class="btn">Explore My Projects</a>
+    </div>
 
+    <div class="hero-image">
+        <img src="profile.jpg.jpeg" alt="Hafsa Asghar" class="profile-pic">
+    </div>
+</section>
 
 <section class="about" id="about">
     <h2>About Me</h2>
