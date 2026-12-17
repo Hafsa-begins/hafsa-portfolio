@@ -254,6 +254,29 @@
 #theme-toggle:hover {
     transform: scale(1.05);
 }  
+        body.light-mode {
+    background: #f1f5f9;
+    color: #101D32;
+}
+
+body.light-mode header,
+body.light-mode section {
+    background: #e2e8f0;
+}
+
+body.light-mode .card,
+body.light-mode .about-card {
+    background: #ffffff;
+    border-color: #cbd5e1;
+}
+
+body.light-mode p {
+    color: #334155;
+}
+
+body.light-mode h2 {
+    color: #101D32;
+}
     </style>
 </head>
 
@@ -390,6 +413,19 @@
 <footer>
     <p>© 2026 Hafsa Asghar | Personal Portfolio</p>
 </footer>
+    
+<script>
+const themeButton = document.getElementById("theme-toggle");
 
+themeButton.addEventListener("click", function() {
+    document.body.classList.toggle("light-mode");
+
+    if (document.body.classList.contains("light-mode")) {
+        themeButton.textContent = "🌙 Dark Mode";
+    } else {
+        themeButton.textContent = "☀️ Light Mode";
+    }
+});
+</script>
 </body>
 </html>
