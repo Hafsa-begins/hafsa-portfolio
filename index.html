@@ -310,6 +310,16 @@ body.light-mode h2 {
         transform: translateY(0);
     }
 } 
+        .hidden {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.7s ease;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
     </style>
 </head>
 
@@ -463,5 +473,21 @@ themeButton.addEventListener("click", function() {
     <button id="topButton" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
     ↑
 </button>
+    <script>
+const cards = document.querySelectorAll('.card, .about-card');
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+        }
+    });
+});
+
+cards.forEach(card => {
+    card.classList.add('hidden');
+    observer.observe(card);
+});
+</script>
 </body>
 </html>
