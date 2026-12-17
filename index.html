@@ -240,15 +240,29 @@
         grid-template-columns: 1fr;
     }
 }
-       
+     #theme-toggle {
+    background: #D6B56D;
+    color: #101D32;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#theme-toggle:hover {
+    transform: scale(1.05);
+}  
     </style>
 </head>
 
 <body>
 
 <header>
-    <div class="logo">HAFSA.</div>
+    <div class="logo">HAFSA</div>
     <nav>
+        <button id="theme-toggle">☀️ Light Mode</button>
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
